@@ -2221,7 +2221,7 @@ dependencies = [
  "argon2",
  "blake3",
  "blueprint-std",
- "hkdf 0.12.4",
+ "hkdf",
  "sha2 0.10.9",
  "sha3 0.10.9",
 ]
@@ -2374,7 +2374,7 @@ dependencies = [
  "futures",
  "hex",
  "k256",
- "libp2p 0.57.0",
+ "libp2p",
  "libsecp256k1",
  "parking_lot",
  "serde",
@@ -2397,7 +2397,7 @@ dependencies = [
  "crossbeam-channel",
  "dashmap",
  "futures",
- "libp2p 0.57.0",
+ "libp2p",
  "round-based",
  "serde",
  "serde_json",
@@ -2504,7 +2504,7 @@ dependencies = [
  "futures-core",
  "futures-util",
  "k256",
- "libp2p 0.57.0",
+ "libp2p",
  "serde",
  "serde_json",
  "thiserror 2.0.18",
@@ -2943,12 +2943,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "cmov"
-version = "0.5.4"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0c9ea0ac24bc397ab3c98583a3c9ba74fa56b09a4449bbe172b9b1ddb016027a"
-
-[[package]]
 name = "cobs"
 version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2966,7 +2960,7 @@ dependencies = [
  "bs58",
  "coins-core",
  "digest 0.10.7",
- "hmac 0.12.1",
+ "hmac",
  "k256",
  "serde",
  "sha2 0.10.9",
@@ -2981,7 +2975,7 @@ checksum = "74b169b26623ff17e9db37a539fe4f15342080df39f129ef7631df7683d6d9d4"
 dependencies = [
  "bitvec",
  "coins-bip32",
- "hmac 0.12.1",
+ "hmac",
  "once_cell",
  "pbkdf2",
  "rand 0.8.8",
@@ -3056,12 +3050,6 @@ name = "const-oid"
 version = "0.9.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2459377285ad874054d797f3ccebf984978aa39129f6eafde5cdc8315b612f8"
-
-[[package]]
-name = "const-oid"
-version = "0.10.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a6ef517f0926dd24a1582492c791b6a4818a4d94e789a334894aa15b0d12f55c"
 
 [[package]]
 name = "const-str"
@@ -3272,15 +3260,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "ctutils"
-version = "0.4.8"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "261af4dc7a06ea8a527a8717d8cbba3417530d6ea14e1edb3de6b67806be474f"
-dependencies = [
- "cmov",
-]
-
-[[package]]
 name = "curve25519-dalek"
 version = "4.1.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3292,22 +3271,6 @@ dependencies = [
  "digest 0.10.7",
  "fiat-crypto 0.2.9",
  "rand_core 0.6.4",
- "rustc_version 0.4.1",
- "subtle",
- "zeroize",
-]
-
-[[package]]
-name = "curve25519-dalek"
-version = "5.0.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b5eed333089e2e1c1ac8c6c0398e5e2497b4c9926ca6d0365ed1e099afa5bc23"
-dependencies = [
- "cfg-if",
- "cpufeatures 0.3.0",
- "curve25519-dalek-derive",
- "digest 0.11.3",
- "fiat-crypto 0.3.0",
  "rustc_version 0.4.1",
  "subtle",
  "zeroize",
@@ -3411,7 +3374,7 @@ version = "0.7.10"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e7c1832837b905bbfb5101e07cc24c8deddf52f93225eee6ead5f4d63d53ddcb"
 dependencies = [
- "const-oid 0.9.6",
+ "const-oid",
  "pem-rfc7468",
  "zeroize",
 ]
@@ -3500,7 +3463,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9ed9a281f7bc9b7576e61468ba615a66a5c8cfdff42420a70aa82701a3b1e292"
 dependencies = [
  "block-buffer 0.10.4",
- "const-oid 0.9.6",
+ "const-oid",
  "crypto-common 0.1.7",
  "subtle",
 ]
@@ -3512,9 +3475,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f1dd6dbb5841937940781866fa1281a1ff7bd3bf827091440879f9994983d5c2"
 dependencies = [
  "block-buffer 0.12.1",
- "const-oid 0.10.2",
  "crypto-common 0.2.2",
- "ctutils",
 ]
 
 [[package]]
@@ -3603,7 +3564,7 @@ dependencies = [
  "elliptic-curve",
  "rfc6979",
  "serdect",
- "signature 2.2.0",
+ "signature",
  "spki",
 ]
 
@@ -3614,16 +3575,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "115531babc129696a58c64a4fef0a8bf9e9698629fb97e9e40767d235cfbcd53"
 dependencies = [
  "pkcs8",
- "signature 2.2.0",
-]
-
-[[package]]
-name = "ed25519"
-version = "3.0.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "29fcf32e6c73d1079f83ab4d782de2d81620346a5f38c6237a86a22f8368980a"
-dependencies = [
- "signature 3.0.0",
+ "signature",
 ]
 
 [[package]]
@@ -3641,23 +3593,10 @@ version = "2.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "70e796c081cee67dc755e1a36a0a172b897fab85fc3f6bc48307991f64e4eca9"
 dependencies = [
- "curve25519-dalek 4.1.3",
- "ed25519 2.2.3",
+ "curve25519-dalek",
+ "ed25519",
  "serde",
  "sha2 0.10.9",
- "subtle",
- "zeroize",
-]
-
-[[package]]
-name = "ed25519-dalek"
-version = "3.0.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6ebaa1a2bf1290ab3bfe5a7b771d050ebffab2711c19a81691c683a5144a25de"
-dependencies = [
- "curve25519-dalek 5.0.0",
- "ed25519 3.0.0",
- "sha2 0.11.1",
  "subtle",
  "zeroize",
 ]
@@ -3668,8 +3607,8 @@ version = "4.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "775765289f7c6336c18d3d66127527820dd45ffd9eb3b6b8ee4708590e6c20f5"
 dependencies = [
- "curve25519-dalek 4.1.3",
- "ed25519 2.2.3",
+ "curve25519-dalek",
+ "ed25519",
  "hashbrown 0.16.1",
  "pkcs8",
  "rand_core 0.6.4",
@@ -3947,7 +3886,7 @@ dependencies = [
  "frost-secp256k1",
  "futures",
  "hex",
- "libp2p 0.57.1",
+ "libp2p",
  "rand 0.8.8",
  "rand_chacha 0.3.1",
  "round-based",
@@ -3987,7 +3926,7 @@ version = "2.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f73eb5fa9311d33450c2320199ad1663b5af7a50061d9627d2e0dc776f0acb27"
 dependencies = [
- "curve25519-dalek 4.1.3",
+ "curve25519-dalek",
  "document-features",
  "frost-core",
  "frost-rerandomized",
@@ -4355,15 +4294,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "hashlink"
-version = "0.12.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a596f1b20ed2cc5ecac41a164aaebc7258057060f06c0cf7a2ba3991ee7990fb"
-dependencies = [
- "hashbrown 0.17.1",
-]
-
-[[package]]
 name = "heapless"
 version = "0.7.17"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4489,16 +4419,7 @@ version = "0.12.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7b5f8eb2ad728638ea2c7d47a21db23b7b58a72ed6a38256b8a1849f15fbbdf7"
 dependencies = [
- "hmac 0.12.1",
-]
-
-[[package]]
-name = "hkdf"
-version = "0.13.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4aaa26c720c68b866f2c96ef5c1264b3e6f473fe5d4ce61cd44bbe913e553018"
-dependencies = [
- "hmac 0.13.0",
+ "hmac",
 ]
 
 [[package]]
@@ -4508,15 +4429,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "6c49c37c09c17a53d937dfbb742eb3a961d65a994e6bcdcf37e7399d0cc8ab5e"
 dependencies = [
  "digest 0.10.7",
-]
-
-[[package]]
-name = "hmac"
-version = "0.13.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6303bc9732ae41b04cb554b844a762b4115a61bfaa81e3e83050991eeb56863f"
-dependencies = [
- "digest 0.11.3",
 ]
 
 [[package]]
@@ -5086,7 +4998,7 @@ dependencies = [
  "js-sys",
  "serde",
  "serde_json",
- "signature 2.2.0",
+ "signature",
  "zeroize",
 ]
 
@@ -5102,7 +5014,7 @@ dependencies = [
  "once_cell",
  "serdect",
  "sha2 0.10.9",
- "signature 2.2.0",
+ "signature",
 ]
 
 [[package]]
@@ -5199,15 +5111,15 @@ dependencies = [
  "futures",
  "futures-timer",
  "getrandom 0.2.17",
- "libp2p-allow-block-list 0.7.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "libp2p-allow-block-list",
  "libp2p-autonat",
- "libp2p-connection-limits 0.7.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "libp2p-connection-limits",
+ "libp2p-core",
  "libp2p-dcutr",
  "libp2p-dns",
  "libp2p-gossipsub",
  "libp2p-identify",
- "libp2p-identity 0.2.14",
+ "libp2p-identity",
  "libp2p-kad",
  "libp2p-mdns",
  "libp2p-metrics",
@@ -5216,47 +5128,14 @@ dependencies = [
  "libp2p-quic",
  "libp2p-relay",
  "libp2p-request-response",
- "libp2p-swarm 0.48.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "libp2p-swarm",
  "libp2p-tcp",
  "libp2p-upnp",
  "libp2p-yamux",
- "multiaddr 0.18.2",
+ "multiaddr",
  "pin-project",
- "rw-stream-sink 0.5.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "rw-stream-sink",
  "thiserror 2.0.18",
-]
-
-[[package]]
-name = "libp2p"
-version = "0.57.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9bd752f66522780daa3acfd0103a2dccb3921e4c09db5f777bfca98227c8e74d"
-dependencies = [
- "bytes",
- "either",
- "futures",
- "futures-timer",
- "getrandom 0.4.2",
- "libp2p-allow-block-list 0.7.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "libp2p-connection-limits 0.7.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "libp2p-core 0.44.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "libp2p-identity 0.3.1",
- "libp2p-swarm 0.48.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "multiaddr 0.19.1",
- "pin-project",
- "rw-stream-sink 0.5.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "thiserror 2.0.18",
-]
-
-[[package]]
-name = "libp2p-allow-block-list"
-version = "0.7.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3074eaa93c889a9f56e5e4ecbbb8a5213652b22af0a1d880504345f2bd8768c4"
-dependencies = [
- "libp2p-core 0.44.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "libp2p-identity 0.3.1",
- "libp2p-swarm 0.48.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -5264,9 +5143,9 @@ name = "libp2p-allow-block-list"
 version = "0.7.0"
 source = "git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6#efc2bfc156b592838c7d469dab345714069619d6"
 dependencies = [
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-identity 0.2.14",
- "libp2p-swarm 0.48.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "libp2p-core",
+ "libp2p-identity",
+ "libp2p-swarm",
 ]
 
 [[package]]
@@ -5279,10 +5158,10 @@ dependencies = [
  "futures",
  "futures-bounded",
  "futures-timer",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-identity 0.2.14",
+ "libp2p-core",
+ "libp2p-identity",
  "libp2p-request-response",
- "libp2p-swarm 0.48.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "libp2p-swarm",
  "prost 0.14.4",
  "prost-codec",
  "rand 0.8.8",
@@ -5295,47 +5174,11 @@ dependencies = [
 [[package]]
 name = "libp2p-connection-limits"
 version = "0.7.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "11b98b22c89fc70113a8988db523b0715e299c804e08da7eb20b8440b8249833"
-dependencies = [
- "libp2p-core 0.44.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "libp2p-identity 0.3.1",
- "libp2p-swarm 0.48.0 (registry+https://github.com/rust-lang/crates.io-index)",
-]
-
-[[package]]
-name = "libp2p-connection-limits"
-version = "0.7.0"
 source = "git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6#efc2bfc156b592838c7d469dab345714069619d6"
 dependencies = [
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-identity 0.2.14",
- "libp2p-swarm 0.48.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
-]
-
-[[package]]
-name = "libp2p-core"
-version = "0.44.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c2b1a55b9d5e51389db344a609d8c2ff35eabd870a8400067d66d2b1b6f8df68"
-dependencies = [
- "either",
- "fnv",
- "futures",
- "futures-timer",
- "libp2p-identity 0.3.1",
- "multiaddr 0.19.1",
- "multihash",
- "multistream-select 0.14.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "parking_lot",
- "pin-project",
- "prost 0.14.4",
- "rand 0.10.2",
- "rw-stream-sink 0.5.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "thiserror 2.0.18",
- "tracing",
- "unsigned-varint",
- "web-time",
+ "libp2p-core",
+ "libp2p-identity",
+ "libp2p-swarm",
 ]
 
 [[package]]
@@ -5347,15 +5190,15 @@ dependencies = [
  "fnv",
  "futures",
  "futures-timer",
- "libp2p-identity 0.2.14",
- "multiaddr 0.18.2",
+ "libp2p-identity",
+ "multiaddr",
  "multihash",
- "multistream-select 0.14.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "multistream-select",
  "parking_lot",
  "pin-project",
  "prost 0.14.4",
  "rand 0.8.8",
- "rw-stream-sink 0.5.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "rw-stream-sink",
  "thiserror 2.0.18",
  "tracing",
  "unsigned-varint",
@@ -5372,10 +5215,10 @@ dependencies = [
  "futures",
  "futures-bounded",
  "futures-timer",
- "hashlink 0.11.1",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-identity 0.2.14",
- "libp2p-swarm 0.48.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "hashlink",
+ "libp2p-core",
+ "libp2p-identity",
+ "libp2p-swarm",
  "prost 0.14.4",
  "prost-codec",
  "thiserror 2.0.18",
@@ -5390,8 +5233,8 @@ source = "git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469d
 dependencies = [
  "futures",
  "hickory-resolver",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-identity 0.2.14",
+ "libp2p-core",
+ "libp2p-identity",
  "parking_lot",
  "smallvec",
  "tracing",
@@ -5412,11 +5255,11 @@ dependencies = [
  "futures",
  "futures-timer",
  "getrandom 0.2.17",
- "hashlink 0.11.1",
+ "hashlink",
  "hex_fmt",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-identity 0.2.14",
- "libp2p-swarm 0.48.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "libp2p-core",
+ "libp2p-identity",
+ "libp2p-swarm",
  "prost 0.14.4",
  "prost-codec",
  "rand 0.8.8",
@@ -5437,9 +5280,9 @@ dependencies = [
  "futures",
  "futures-bounded",
  "futures-timer",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-identity 0.2.14",
- "libp2p-swarm 0.48.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "libp2p-core",
+ "libp2p-identity",
+ "libp2p-swarm",
  "prost 0.14.4",
  "prost-codec",
  "smallvec",
@@ -5454,31 +5297,13 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9525f3831544f7ae497bde79adf114ef127b0fbbb97edbbf692a80408636421c"
 dependencies = [
  "bs58",
- "ed25519-dalek 2.2.0",
- "hkdf 0.12.4",
+ "ed25519-dalek",
+ "hkdf",
  "multihash",
  "prost 0.14.4",
  "rand 0.8.8",
  "serde",
  "sha2 0.10.9",
- "thiserror 2.0.18",
- "tracing",
- "zeroize",
-]
-
-[[package]]
-name = "libp2p-identity"
-version = "0.3.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4af6ad75465f6bf26a1001ddbf6f2b6b84a4673bf6de289f68cdbb1430098627"
-dependencies = [
- "bs58",
- "ed25519-dalek 3.0.0",
- "hkdf 0.13.0",
- "multihash",
- "prost 0.14.4",
- "rand 0.10.2",
- "sha2 0.11.1",
  "thiserror 2.0.18",
  "tracing",
  "zeroize",
@@ -5496,9 +5321,9 @@ dependencies = [
  "futures",
  "futures-bounded",
  "futures-timer",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-identity 0.2.14",
- "libp2p-swarm 0.48.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "libp2p-core",
+ "libp2p-identity",
+ "libp2p-swarm",
  "prost 0.14.4",
  "prost-codec",
  "rand 0.8.8",
@@ -5519,9 +5344,9 @@ dependencies = [
  "futures",
  "hickory-proto",
  "if-watch",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-identity 0.2.14",
- "libp2p-swarm 0.48.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "libp2p-core",
+ "libp2p-identity",
+ "libp2p-swarm",
  "rand 0.8.8",
  "smallvec",
  "socket2 0.6.4",
@@ -5535,15 +5360,15 @@ version = "0.18.0"
 source = "git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6#efc2bfc156b592838c7d469dab345714069619d6"
 dependencies = [
  "futures",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "libp2p-core",
  "libp2p-dcutr",
  "libp2p-gossipsub",
  "libp2p-identify",
- "libp2p-identity 0.2.14",
+ "libp2p-identity",
  "libp2p-kad",
  "libp2p-ping",
  "libp2p-relay",
- "libp2p-swarm 0.48.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "libp2p-swarm",
  "pin-project",
  "prometheus-client",
  "web-time",
@@ -5557,9 +5382,9 @@ dependencies = [
  "asynchronous-codec",
  "bytes",
  "futures",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-identity 0.2.14",
- "multiaddr 0.18.2",
+ "libp2p-core",
+ "libp2p-identity",
+ "multiaddr",
  "multihash",
  "prost 0.14.4",
  "rand 0.8.8",
@@ -5578,9 +5403,9 @@ source = "git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469d
 dependencies = [
  "futures",
  "futures-timer",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-identity 0.2.14",
- "libp2p-swarm 0.48.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "libp2p-core",
+ "libp2p-identity",
+ "libp2p-swarm",
  "rand 0.8.8",
  "tracing",
  "web-time",
@@ -5594,8 +5419,8 @@ dependencies = [
  "futures",
  "futures-timer",
  "if-watch",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-identity 0.2.14",
+ "libp2p-core",
+ "libp2p-identity",
  "libp2p-tls",
  "quinn",
  "rand 0.8.8",
@@ -5618,9 +5443,9 @@ dependencies = [
  "futures",
  "futures-bounded",
  "futures-timer",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-identity 0.2.14",
- "libp2p-swarm 0.48.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "libp2p-core",
+ "libp2p-identity",
+ "libp2p-swarm",
  "prost 0.14.4",
  "prost-codec",
  "rand 0.8.8",
@@ -5638,35 +5463,13 @@ dependencies = [
  "cbor4ii",
  "futures",
  "futures-bounded",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-identity 0.2.14",
- "libp2p-swarm 0.48.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "libp2p-core",
+ "libp2p-identity",
+ "libp2p-swarm",
  "rand 0.8.8",
  "serde",
  "smallvec",
  "tracing",
-]
-
-[[package]]
-name = "libp2p-swarm"
-version = "0.48.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "57ccbe1baeaef036ffde4b265871e11c64d29464036bba635378f356bcdca854"
-dependencies = [
- "either",
- "fnv",
- "futures",
- "futures-timer",
- "getrandom 0.4.2",
- "hashlink 0.12.2",
- "libp2p-core 0.44.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "libp2p-identity 0.3.1",
- "multistream-select 0.14.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "rand 0.10.2",
- "smallvec",
- "tracing",
- "wasm-bindgen-futures",
- "web-time",
 ]
 
 [[package]]
@@ -5679,11 +5482,11 @@ dependencies = [
  "futures",
  "futures-timer",
  "getrandom 0.2.17",
- "hashlink 0.11.1",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-identity 0.2.14",
+ "hashlink",
+ "libp2p-core",
+ "libp2p-identity",
  "libp2p-swarm-derive",
- "multistream-select 0.14.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "multistream-select",
  "rand 0.8.8",
  "smallvec",
  "tokio",
@@ -5711,7 +5514,7 @@ dependencies = [
  "futures-timer",
  "if-watch",
  "libc",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "libp2p-core",
  "socket2 0.6.4",
  "tokio",
  "tracing",
@@ -5724,8 +5527,8 @@ source = "git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469d
 dependencies = [
  "futures",
  "futures-rustls",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-identity 0.2.14",
+ "libp2p-core",
+ "libp2p-identity",
  "rcgen 0.13.2",
  "ring",
  "rustls",
@@ -5743,8 +5546,8 @@ dependencies = [
  "futures",
  "futures-timer",
  "igd-next",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
- "libp2p-swarm 0.48.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "libp2p-core",
+ "libp2p-swarm",
  "tokio",
  "tracing",
 ]
@@ -5755,7 +5558,7 @@ version = "0.48.0"
 source = "git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6#efc2bfc156b592838c7d469dab345714069619d6"
 dependencies = [
  "futures",
- "libp2p-core 0.44.0 (git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6)",
+ "libp2p-core",
  "thiserror 2.0.18",
  "tracing",
  "yamux",
@@ -6030,26 +5833,7 @@ dependencies = [
  "arrayref",
  "byteorder",
  "data-encoding",
- "libp2p-identity 0.2.14",
- "multibase",
- "multihash",
- "percent-encoding",
- "serde",
- "static_assertions",
- "unsigned-varint",
- "url",
-]
-
-[[package]]
-name = "multiaddr"
-version = "0.19.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fd707c05eadfb37577f01cbec206726feeecf0b9edea259aee6fc9bc541ee253"
-dependencies = [
- "byteorder",
- "bytes",
- "data-encoding",
- "libp2p-identity 0.3.1",
+ "libp2p-identity",
  "multibase",
  "multihash",
  "percent-encoding",
@@ -6086,20 +5870,6 @@ name = "multimap"
 version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1d87ecb2933e8aeadb3e3a02b828fed80a7528047e68b4f424523a0981a3a084"
-
-[[package]]
-name = "multistream-select"
-version = "0.14.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1365a5fcbeb5c688f3c849229d06692e27c9af0c16c3126bd1589b680aa39f88"
-dependencies = [
- "bytes",
- "futures",
- "pin-project",
- "smallvec",
- "tracing",
- "unsigned-varint",
-]
 
 [[package]]
 name = "multistream-select"
@@ -6657,7 +6427,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f8ed6a7761f76e3b9f92dfb0a60a6a6477c61024b775147ff0973a02653abaf2"
 dependencies = [
  "digest 0.10.7",
- "hmac 0.12.1",
+ "hmac",
 ]
 
 [[package]]
@@ -7499,7 +7269,7 @@ version = "0.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f8dd2a808d456c4a54e300a23e9f5a67e122c3024119acbfd73e3bf664491cb2"
 dependencies = [
- "hmac 0.12.1",
+ "hmac",
  "subtle",
 ]
 
@@ -7646,7 +7416,7 @@ dependencies = [
  "ark-std 0.5.0",
  "ctr",
  "hex",
- "hkdf 0.12.4",
+ "hkdf",
  "num-bigint",
  "num-traits",
  "pbkdf2",
@@ -7838,17 +7608,6 @@ dependencies = [
 [[package]]
 name = "rw-stream-sink"
 version = "0.5.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "57736c2b47f266c94699b56dc7b4f0a5a669ee87e5ef62bc4a54d8e05945353d"
-dependencies = [
- "futures",
- "pin-project",
- "static_assertions",
-]
-
-[[package]]
-name = "rw-stream-sink"
-version = "0.5.0"
 source = "git+https://github.com/libp2p/rust-libp2p?rev=efc2bfc156b592838c7d469dab345714069619d6#efc2bfc156b592838c7d469dab345714069619d6"
 dependencies = [
  "futures",
@@ -7922,7 +7681,7 @@ dependencies = [
  "aead",
  "arrayref",
  "arrayvec",
- "curve25519-dalek 4.1.3",
+ "curve25519-dalek",
  "getrandom_or_panic",
  "merlin",
  "rand_core 0.6.4",
@@ -8239,17 +7998,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "sha2"
-version = "0.11.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "47d7069beb7d6ac7b9acd1039986e73443f24234f41074da099d6f994ac9ad19"
-dependencies = [
- "cfg-if",
- "cpufeatures 0.3.0",
- "digest 0.11.3",
-]
-
-[[package]]
 name = "sha3"
 version = "0.10.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -8321,12 +8069,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "signature"
-version = "3.0.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "28d567dcbaf0049cb8ac2608a76cd95ff9e4412e1899d389ee400918ca7537f5"
-
-[[package]]
 name = "simd_cesu8"
 version = "1.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -8372,7 +8114,7 @@ dependencies = [
  "aes-gcm",
  "blake2",
  "chacha20poly1305",
- "curve25519-dalek 4.1.3",
+ "curve25519-dalek",
  "rand_core 0.6.4",
  "ring",
  "rustc_version 0.4.1",
@@ -10172,7 +9914,7 @@ version = "2.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c7e468321c81fb07fa7f4c636c3972b9100f0346e5b6a9f2bd0603a52f7ed277"
 dependencies = [
- "curve25519-dalek 4.1.3",
+ "curve25519-dalek",
  "rand_core 0.6.4",
  "serde",
  "zeroize",
