@@ -34,7 +34,8 @@ serde_json = "1"
 rand = "0.8"
 rand_chacha = "0.3"
 futures = "0.3"
-libp2p = { version = "0.57", default-features = false }
+# Match the Blueprint SDK network backend so every party map uses the same PeerId.
+libp2p = { git = "https://github.com/libp2p/rust-libp2p", rev = "efc2bfc156b592838c7d469dab345714069619d6", default-features = false }
 thiserror = "2"
 displaydoc = "0.2"
 
